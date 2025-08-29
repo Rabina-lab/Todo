@@ -1,0 +1,35 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Todo</title>
+  <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet" />
+  <link rel="icon" type="image/x-icon" href="{% static 'img/logo.avif' %}" />
+
+</head>
+<body>
+
+  <div class="container py-4">
+
+    <nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/">
+      <img src="{% static 'img/logo.avif' %}" alt="Logo" width="30" height="24" class="d-inline-block align-text-top">
+      Todo
+    </a>
+  </div>
+</nav>
+    {% block content %}
+
+    {% endblock content %}
+    
+    </div>
+    
+
+
+  <script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+</body>
+</html>
